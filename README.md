@@ -1,10 +1,10 @@
-# OrgCentri v1.0 - The "Genesis" Release
+# OrgCentri v1.1.0 - The "Genesis" Release
 **The Local-First Governance Platform for Salesforce.**  
 Secure. Private. Zero Latency.
 
 ---
 
-### 📥 Download OrgCentri v1.0
+### 📥 Download OrgCentri v1.1.0
 | Platform | Installer | Architecture |
 | :--- | :--- | :--- |
 | 🍎 **macOS** | [**Download for Mac**](https://github.com/pchavali09/orgcentri-releases/releases/latest/download/OrgCentri-Mac.dmg) | Universal (Apple Silicon M1/M2/M3 + Intel) |
