@@ -1,10 +1,10 @@
-# OrgCentri v1.2.0 - Release Notes
+# OrgCentri v1.2.1 - Release Notes
 **The Local-First Governance Platform for Salesforce.**  
 Secure. Private. Zero Latency.
 
 ---
 
-### 📥 Download OrgCentri v1.2.0
+### 📥 Download OrgCentri v1.2.1
 | Platform | Installer | Architecture |
 | :--- | :--- | :--- |
 | 🍎 **macOS** | [**Download for Mac**](https://github.com/pchavali09/orgcentri-releases/releases/latest/download/OrgCentri-Mac.dmg) | Universal (Apple Silicon M1/M2/M3 + Intel) |
@@ -15,15 +15,9 @@ Secure. Private. Zero Latency.
 
 ---
 
-### 🚀 Release Highlights (v1.2.0)
+### 🚀 Release Highlights (v1.2.1)
 
-#### 🧬 Permission Intelligence & Profile Redundancy Verification
-* **Subset Analysis Fix:** Fixed manual subset checks for Profile Redundancy. Explicitly fetches `createdAt` fallback timestamp when `sfdcCreatedDate` metadata is missing, restoring correct hierarchy evaluation.
-* **True-State Pipeline:** Permission Intelligence pipeline hardened against SOQL injection and edge-case permission parsing issues.
-* **Clustering Engine Validation:** Algorithmic validation for profile clustering and UI rendering performance.
-
-#### 🛡️ Security & Observability Enhancements (v1.1 / v1.1.1)
-* **React Router Security Patch:** Dependencies `react-router` and `react-router-dom` bumped to patch high-severity XSS and redirect vulnerabilities.
-* **Flight Recorder Logging:** Persistent, centralized process logging using `electron-log` across main process and all background worker threads.
-* **Lemon Squeezy Licensing:** Enterprise-grade entitlement management backed by server validation and offline Ed25519 cryptographic signatures.
-* **Auto-Update System:** Configured seamless background updates via GitHub public releases repository.
+#### 🔄 Seamless Over-The-Air (OTA) Updating
+* **Enhanced Auto-Updater Channel:** Verified end-to-end background update delivery across macOS and Windows.
+* **Apple Notarization & Code Signing:** Embedded official Developer ID signatures and Apple Notarization tickets for Gatekeeper compliance.
+* **Permission Intelligence Engine:** Complete Profile Redundancy and SOQL Injection prevention optimizations.
