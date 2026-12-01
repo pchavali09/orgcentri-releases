@@ -1,10 +1,10 @@
-# OrgCentri v1.2.2 - Release Notes
+# OrgCentri v1.2.3 - Release Notes
 **The Local-First Governance Platform for Salesforce.**  
 Secure. Private. Zero Latency.
 
 ---
 
-### 📥 Download OrgCentri v1.2.2
+### 📥 Download OrgCentri v1.2.3
 | Platform | Installer | Architecture |
 | :--- | :--- | :--- |
 | 🍎 **macOS** | [**Download for Mac**](https://github.com/pchavali09/orgcentri-releases/releases/latest/download/OrgCentri-Mac.dmg) | Universal (Apple Silicon M1/M2/M3 + Intel) |
@@ -12,7 +12,7 @@ Secure. Private. Zero Latency.
 
 ---
 
-### 🚀 Release Highlights (v1.2.2)
+### 🚀 Release Highlights (v1.2.3)
 
 #### 🔄 Verified Over-The-Air (OTA) Updating
 * **Live Update Delivery:** Seamless zero-downtime background update deployment.
