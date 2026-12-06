@@ -1,17 +1,33 @@
-# OrgCentri v1.2.5 - Release Notes
+# OrgCentri v1.2.6 - Release Notes
 **The Local-First Governance Platform for Salesforce.**  
 Secure. Private. Zero Latency.
 
 ---
 
-### 📥 Download OrgCentri v1.2.5
+### 📥 Download OrgCentri v1.2.6
 | Platform | Installer | Architecture |
 | :--- | :--- | :--- |
 | 🍎 **macOS** | [**Download for Mac**](https://github.com/pchavali09/orgcentri-releases/releases/latest/download/OrgCentri-Mac.dmg) | Universal (Apple Silicon M1/M2/M3 + Intel) |
 | 🪟 **Windows** | [**Download for Windows**](https://github.com/pchavali09/orgcentri-releases/releases/latest/download/OrgCentri-Windows.exe) | x64 |
 
 ---
+### 🚀 Release Highlights (v1.2.6)
 
+**After updating, sync your org and run the Security check again** so results use the new checks.
+
+#### Rebuilt Security Intelligence
+* **Salesforce Health Check inside OrgCentri:** see your org's Health Check score and settings, and switch between the standard baseline and your own custom baselines.
+* **Connected App and token review:** each app and each user holding access tokens is listed once, with plain risk labels and a recommended action.
+* **Honest results:** when something can't be read, OrgCentri shows Not Available or Partly Checked instead of a false OK, and keeps your last good result.
+* **Clearer layout:** tabbed sections, wording that matches Salesforce Setup, consistent score colours, and the Health Check score on the Dashboard after each scan.
+
+#### Reliability and safety
+* **Safer sign-in to Salesforce** and stronger licence checks.
+* **More reliable sync:** a failed batch is retried once, and a sync that can't finish stops with an error instead of saving partial data.
+* **Offline notice:** if your licence hasn't been rechecked recently, a notice tells you.
+* **One log folder:** all logs now go to a single OrgCentri folder, which makes support easier.
+
+---
 ### 🚀 Release Highlights (v1.2.5)
 
 **After updating, sync your org again** so results reflect the new analysis.
