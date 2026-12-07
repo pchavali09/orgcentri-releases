@@ -1,14 +1,23 @@
-# OrgCentri v1.2.6 - Release Notes
+# OrgCentri v1.2.7 - Release Notes
 **The Local-First Governance Platform for Salesforce.**  
 Secure. Private. Zero Latency.
 
 ---
 
-### 📥 Download OrgCentri v1.2.6
+### 📥 Download OrgCentri v1.2.7
 | Platform | Installer | Architecture |
 | :--- | :--- | :--- |
 | 🍎 **macOS** | [**Download for Mac**](https://github.com/pchavali09/orgcentri-releases/releases/latest/download/OrgCentri-Mac.dmg) | Universal (Apple Silicon M1/M2/M3 + Intel) |
 | 🪟 **Windows** | [**Download for Windows**](https://github.com/pchavali09/orgcentri-releases/releases/latest/download/OrgCentri-Windows.exe) | x64 |
+
+---
+### 🚀 Release Highlights (v1.2.7)
+
+**A new look. No changes to your data or settings, and no need to sync again.**
+
+#### New brand
+* **New logo and app icon:** OrgCentri has a new mark. You will see it on the Mac app icon, the Windows installer and shortcuts, and the taskbar.
+* **OrgCentri Desktop:** the sidebar and start-up screen now show the new logo with the name "OrgCentri Desktop", with sharper text in light and dark mode.
 
 ---
 ### 🚀 Release Highlights (v1.2.6)
