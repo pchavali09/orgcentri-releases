@@ -1,14 +1,30 @@
-# OrgCentri v1.2.7 - Release Notes
+# OrgCentri v1.2.8 - Release Notes
 **The Local-First Governance Platform for Salesforce.**  
 Secure. Private. Zero Latency.
 
 ---
 
-### 📥 Download OrgCentri v1.2.7
+### 📥 Download OrgCentri v1.2.8
 | Platform | Installer | Architecture |
 | :--- | :--- | :--- |
 | 🍎 **macOS** | [**Download for Mac**](https://github.com/pchavali09/orgcentri-releases/releases/latest/download/OrgCentri-Mac.dmg) | Universal (Apple Silicon M1/M2/M3 + Intel) |
 | 🪟 **Windows** | [**Download for Windows**](https://github.com/pchavali09/orgcentri-releases/releases/latest/download/OrgCentri-Windows.exe) | x64 |
+
+---
+### 🚀 Release Highlights (v1.2.8)
+
+**A fix for Mac Keychain access and an easier way to reconnect. No changes to your data.**
+
+**Mac users:** if macOS asks about "OrgCentri Safe Storage", click **Always Allow**. OrgCentri needs it to read your saved Salesforce login.
+
+#### Keychain access
+* **Clear guidance:** if access is not allowed, OrgCentri now tells you what happened and how to fix it. Quit, open it again and click Always Allow.
+* **Your orgs and history stay in place:** you do not need to remove an org to fix this.
+
+#### Reconnect
+* **Reconnect button on every org:** sign in again from System Configuration and keep the org's name and history.
+* **Clearer Remove Org warning:** it now says that scan history and snapshots are permanently deleted.
+* **Better error logs:** easier for support to see what went wrong.
 
 ---
 ### 🚀 Release Highlights (v1.2.7)
