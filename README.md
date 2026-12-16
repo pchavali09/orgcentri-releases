@@ -1,14 +1,26 @@
-# OrgCentri v1.2.8 - Release Notes
+# OrgCentri v1.2.9 - Release Notes
 **The Local-First Governance Platform for Salesforce.**  
 Secure. Private. Zero Latency.
 
 ---
 
-### 📥 Download OrgCentri v1.2.8
+### 📥 Download OrgCentri v1.2.9
 | Platform | Installer | Architecture |
 | :--- | :--- | :--- |
 | 🍎 **macOS** | [**Download for Mac**](https://github.com/pchavali09/orgcentri-releases/releases/latest/download/OrgCentri-Mac.dmg) | Universal (Apple Silicon M1/M2/M3 + Intel) |
 | 🪟 **Windows** | [**Download for Windows**](https://github.com/pchavali09/orgcentri-releases/releases/latest/download/OrgCentri-Windows.exe) | x64 |
+
+---
+### 🚀 Release Highlights (v1.2.9)
+
+**Sign-in now works with passkeys and company sign-in. No changes to your data.**
+
+#### Sign-in
+* **Passkeys:** if your Salesforce account uses a passkey, OrgCentri now helps you finish signing in. When asked, choose **Open In Browser**; OrgCentri completes the connection when you return.
+* **Open In Browser:** if the sign-in window seems stuck, you can continue in your web browser.
+* **Clear result page:** after a browser sign-in, a page confirms whether it worked and says it is safe to close the tab.
+* **Closing the window:** closing the sign-in window no longer leaves OrgCentri on "Connecting".
+* **Fresh sign-in in the browser:** you choose which Salesforce user signs in each time.
 
 ---
 ### 🚀 Release Highlights (v1.2.8)
