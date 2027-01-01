@@ -1,14 +1,57 @@
-# OrgCentri v1.2.9 - Release Notes
+# OrgCentri v2.0.0 - Release Notes
 **The Local-First Governance Platform for Salesforce.**  
 Secure. Private. Zero Latency.
 
 ---
 
-### 📥 Download OrgCentri v1.2.9
+### 📥 Download OrgCentri v2.0.0
 | Platform | Installer | Architecture |
 | :--- | :--- | :--- |
 | 🍎 **macOS** | [**Download for Mac**](https://github.com/pchavali09/orgcentri-releases/releases/latest/download/OrgCentri-Mac.dmg) | Universal (Apple Silicon M1/M2/M3 + Intel) |
 | 🪟 **Windows** | [**Download for Windows**](https://github.com/pchavali09/orgcentri-releases/releases/latest/download/OrgCentri-Windows.exe) | x64 |
+
+---
+### 🚀 Release Highlights (v2.0.0)
+
+**A new Command Center, clearer recommendations, and a view of your access before and after cleanup. After updating, sync each org once and run your scans again.**
+
+#### Before you update
+* **Mac:** this version needs macOS 13 or newer.
+* **License keys are replaced by license files.** Have an old key? Contact **contact@orgcentri.ai** for your license file before you update.
+* **Updated Terms (1.1):** you will be asked once to review and accept them.
+* **Your orgs and snapshot history stay in place.**
+
+#### Command Center
+* **Overall org health:** one score, with a card for each module.
+* **High risk counted apart:** a good score never hides a serious item.
+
+#### Profile and Permission Intelligence
+* **One recommendation per item:** Remove, Merge, Consolidate, Review, Keep or Keep For Now, with the reason and the steps.
+* **Profiles, permission sets, groups and muting are judged together.**
+* **Before and after:** see what people can access today and after cleanup, and whether anyone's access would change.
+* **Compare** profiles or permission sets side by side.
+
+#### Identity Intelligence
+* **Idle users:** see who stopped signing in, what they can still do, and what depends on them.
+* **Compare Users:** see why two people have different access.
+
+#### Agent Intelligence
+* **Agents with more access than they need,** and how to limit them.
+
+#### Security Intelligence
+* **Sign-In Methods:** see how each integration signs in, and which ones use a stored password, an outdated method or an admin user.
+
+#### License files
+* **Checked on your computer,** with no license server. Add yours in **System Configuration > License**.
+* **After the 5-day trial,** Idle Users and the Profile and Permission lists with basic results stay free.
+
+#### Security and privacy
+* **Removing an org also ends its login at Salesforce,** when Salesforce can be reached.
+* **User IDs saved by earlier versions are replaced with random numbers** the first time you start 2.0.0.
+* **Your Salesforce data stays on your computer.** OrgCentri connects only to your Salesforce org and to GitHub to check for and download updates. While you sign in, Salesforce's own page may load other web content.
+
+#### Windows
+* **Updates:** OrgCentri tells you when a new version is out. You download and install it yourself.
 
 ---
 ### 🚀 Release Highlights (v1.2.9)
